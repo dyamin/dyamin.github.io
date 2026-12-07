@@ -42,8 +42,8 @@ Before that I spent a decade shipping production systems — DeFi risk platforms
      (whenever something ships — see docs/MARKETING_PLAN.md). Keep it to one truthful sentence. -->
 <div class="now-strip">
   <span class="now-label"><span class="now-dot" aria-hidden="true"></span>Now</span>
-  <span class="now-text">Just launched <a href="/blog/">the blog</a> with two essays — <a href="/blog/2026/brains-remember-agents-forget/">what measuring human memory taught me about agent memory</a> and <a href="/blog/2026/llm-agents-clinical-genomics/">lessons from shipping LLM agents where wrong answers matter</a> — and building <strong>memprobe</strong>, an open eval harness that tests agent memory by behavior rather than self-report.</span>
-  <span class="now-stamp">updated Sep 2026</span>
+  <span class="now-text">Writing on <a href="/blog/">the blog</a> about agent memory and evals — start with <a href="/blog/2026/brains-remember-agents-forget/">what measuring human memory taught me about agent memory</a> and <a href="/blog/2026/llm-agents-clinical-genomics/">lessons from shipping LLM agents where wrong answers matter</a>.</span>
+  <span class="now-stamp">updated Dec 2026</span>
 </div>
 
 <div class="proof-strip">

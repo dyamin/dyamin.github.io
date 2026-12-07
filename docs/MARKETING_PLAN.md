@@ -79,6 +79,11 @@ Your LinkedIn already says **"Senior AI Engineer & Data Scientist | LLMs & Agent
 - **Search Console verified (#2)** the same day via the HTML-tag method; sitemap submitted.
 - Still Daniel-only from the monthly audit: analytics ID (#5), memprobe repo (#16), and the LinkedIn summary for the essay (#10, copy in `docs/DISTRIBUTION_KIT.md` §2) within 24h of the deploy.
 
+**Freshness fix (Dec 7 2026)**
+
+- **"Now" strip made truthful again:** the Sep 2026 text ("Just launched the blog… and building **memprobe**") was three months stale, and `github.com/dyamin/memprobe` still doesn't exist publicly, so the strip was pointing visitors at a project they couldn't find. It now points at the two published essays, and the stamp is Dec 2026. **Re-add memprobe (with a link) the day the repo goes public (#16).**
+- Still Daniel-only: analytics ID (#5, `analytics:` in `_config.yml` is still empty), memprobe repo (#16), and publishing draft #3 (`_drafts/no-report-evals.md`). The news timeline has sat at Sep 6 2026 since then, and the next ship is what refreshes it.
+
 ## Your action list (things only you can do)
 
 **This week (~2 hours total)**
